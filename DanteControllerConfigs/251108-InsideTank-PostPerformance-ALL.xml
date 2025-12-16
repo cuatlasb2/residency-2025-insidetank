@@ -1,0 +1,4421 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<preset version="2.1.0">
+    <name>251108-InsideTank-PostPerformance-ALL</name>
+    <description>Dante Controller preset</description>
+    <device>
+        <name>AudioEdit-Mics-25-28-Out-13-14</name>
+        <default_name>DD-BN40-9321b1</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE9321B1</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001658</model_id>
+        <model_name>DD-BN40</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>AudioEdit-Mics-25-28-Out-13-14</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.130</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>AudioEdit-Mic 25</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>AudioEdit-Mic 26</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>AudioEdit-Mic 27</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>AudioEdit-Mic 28</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>AudioEdit-Out 13</name>
+            <subscribed_channel>33</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>AudioEdit-Out 14</name>
+            <subscribed_channel>34</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>AudioEdit-Mics29-32-Outs-15-16</name>
+        <default_name>DD-BN40-9242c2</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE9242C2</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001658</model_id>
+        <model_name>DD-BN40</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>AudioEdit-Mics29-32-Outs-15-16</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.131</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>AudioEdit-Mic 29</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>AudioEdit-Mic 30</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>AudioEdit-Mic 31</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>AudioEdit-Mic 32</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>AudioEdit-Out 15</name>
+            <subscribed_channel>35</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>AudioEdit-Out 16</name>
+            <subscribed_channel>36</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BB-AV5-Mics-5-8-Out-3-4</name>
+        <default_name>DD-BN40-9321d3</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE9321D3</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001658</model_id>
+        <model_name>DD-BN40</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>BB-AV5-Mics-5-8-Out-3-4</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.125</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>BB-Mic 5</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>BB-Mic 6</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>BB-Mic 7</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>BB-Mic 8</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>BB-Out 3</name>
+            <subscribed_channel>23</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>BB-Out 4</name>
+            <subscribed_channel>24</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BB-AV5-Mics-9-12-Out-5-6</name>
+        <default_name>DD-BN40-9321b2</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE9321B2</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001658</model_id>
+        <model_name>DD-BN40</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>BB-AV5-Mics-9-12-Out-5-6</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.126</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>BB-Mic 9</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>BB-Mic 10</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>BB-Mic 11</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>BB-Mic 12</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>BB-Out 5</name>
+            <subscribed_channel>25</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>BB-Out 6</name>
+            <subscribed_channel>26</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BB-AV5-Mics1-4-Outs1-2</name>
+        <default_name>DD-BN40-924410</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE924410</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001658</model_id>
+        <model_name>DD-BN40</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>BB-AV5-Mics1-4-Outs1-2</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.124</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>BB-Mic 1</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>BB-Mic 2</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>BB-Mic 3</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>BB-Mic 4</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>BB-Out1</name>
+            <subscribed_channel>21</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>BB-Out 2</name>
+            <subscribed_channel>22</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BB-AV8-Mics-13-16-Out-7-8</name>
+        <default_name>DD-BN40-9243e3</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE9243E3</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001658</model_id>
+        <model_name>DD-BN40</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>BB-AV8-Mics-13-16-Out-7-8</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.127</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>BB-Mic 13</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>BB-Mic 14</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>BB-Mic 15</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>BB-Mic 16</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>BB-Out 7</name>
+            <subscribed_channel>27</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>BB-Out 8</name>
+            <subscribed_channel>28</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BB-AV8-Mics-17-20-Out-9-10</name>
+        <default_name>DD-BN40-924414</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE924414</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001658</model_id>
+        <model_name>DD-BN40</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>BB-AV8-Mics-17-20-Out-9-10</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.128</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>BB-Mic 17</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>BB-Mic 18</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>BB-Mic 19</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>BB-Mic 20</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>BB-Out 9</name>
+            <subscribed_channel>29</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>BB-Out 10</name>
+            <subscribed_channel>30</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BB-AV8-Mics21-24-Out-11-12</name>
+        <default_name>DD-BN40-9321d7</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE9321D7</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001658</model_id>
+        <model_name>DD-BN40</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>BB-AV8-Mics21-24-Out-11-12</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.129</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>BB-Mic 21</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>BB-Mic 22</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>BB-Mic 23</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>BB-Mic 24</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>BB-Out 11</name>
+            <subscribed_channel>31</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>BB-Out 12</name>
+            <subscribed_channel>32</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BB-Spatial-Mac-Mini</name>
+        <default_name>RedPCIeR-051906</default_name>
+        <instance_id>
+            <device_id>001DC10519060000</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>466F637573726974</manufacturer_id>
+        <manufacturer_name>Focusrite Audio Engineering Ltd.</manufacturer_name>
+        <model_id>5265645043496552</model_id>
+        <model_name>RedNet PCIeR</model_name>
+        <model_version>4.0.10</model_version>
+        <device_type>5043496500000000</device_type>
+        <device_type_string>Dante PCIe IF</device_type_string>
+        <friendly_name>BB-Spatial-Mac-Mini</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.165</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>0.0.0.0</gateway>
+                <dnsserver>192.168.10.1</dnsserver>
+            </ipv4_address>
+        </interface>
+        <interface network="1">
+            <ipv4_address mode="dynamic"/>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txchannel danteId="17" mediaType="audio">
+            <label>17</label>
+        </txchannel>
+        <txchannel danteId="18" mediaType="audio">
+            <label>18</label>
+        </txchannel>
+        <txchannel danteId="19" mediaType="audio">
+            <label>19</label>
+        </txchannel>
+        <txchannel danteId="20" mediaType="audio">
+            <label>20</label>
+        </txchannel>
+        <txchannel danteId="21" mediaType="audio">
+            <label>21</label>
+        </txchannel>
+        <txchannel danteId="22" mediaType="audio">
+            <label>22</label>
+        </txchannel>
+        <txchannel danteId="23" mediaType="audio">
+            <label>23</label>
+        </txchannel>
+        <txchannel danteId="24" mediaType="audio">
+            <label>24</label>
+        </txchannel>
+        <txchannel danteId="25" mediaType="audio">
+            <label>25</label>
+        </txchannel>
+        <txchannel danteId="26" mediaType="audio">
+            <label>26</label>
+        </txchannel>
+        <txchannel danteId="27" mediaType="audio">
+            <label>27</label>
+        </txchannel>
+        <txchannel danteId="28" mediaType="audio">
+            <label>28</label>
+        </txchannel>
+        <txchannel danteId="29" mediaType="audio">
+            <label>29</label>
+        </txchannel>
+        <txchannel danteId="30" mediaType="audio">
+            <label>30</label>
+        </txchannel>
+        <txchannel danteId="31" mediaType="audio">
+            <label>31</label>
+        </txchannel>
+        <txchannel danteId="32" mediaType="audio">
+            <label>32</label>
+        </txchannel>
+        <txchannel danteId="33" mediaType="audio">
+            <label>33</label>
+        </txchannel>
+        <txchannel danteId="34" mediaType="audio">
+            <label>34</label>
+        </txchannel>
+        <txchannel danteId="35" mediaType="audio">
+            <label>35</label>
+        </txchannel>
+        <txchannel danteId="36" mediaType="audio">
+            <label>36</label>
+        </txchannel>
+        <txchannel danteId="37" mediaType="audio">
+            <label>37</label>
+        </txchannel>
+        <txchannel danteId="38" mediaType="audio">
+            <label>38</label>
+        </txchannel>
+        <txchannel danteId="39" mediaType="audio">
+            <label>39</label>
+        </txchannel>
+        <txchannel danteId="40" mediaType="audio">
+            <label>40</label>
+        </txchannel>
+        <txchannel danteId="41" mediaType="audio">
+            <label>41</label>
+        </txchannel>
+        <txchannel danteId="42" mediaType="audio">
+            <label>42</label>
+        </txchannel>
+        <txchannel danteId="43" mediaType="audio">
+            <label>43</label>
+        </txchannel>
+        <txchannel danteId="44" mediaType="audio">
+            <label>44</label>
+        </txchannel>
+        <txchannel danteId="45" mediaType="audio">
+            <label>45</label>
+        </txchannel>
+        <txchannel danteId="46" mediaType="audio">
+            <label>46</label>
+        </txchannel>
+        <txchannel danteId="47" mediaType="audio">
+            <label>47</label>
+        </txchannel>
+        <txchannel danteId="48" mediaType="audio">
+            <label>48</label>
+        </txchannel>
+        <txchannel danteId="49" mediaType="audio">
+            <label>49</label>
+        </txchannel>
+        <txchannel danteId="50" mediaType="audio">
+            <label>50</label>
+        </txchannel>
+        <txchannel danteId="51" mediaType="audio">
+            <label>51</label>
+        </txchannel>
+        <txchannel danteId="52" mediaType="audio">
+            <label>52</label>
+        </txchannel>
+        <txchannel danteId="53" mediaType="audio">
+            <label>53</label>
+        </txchannel>
+        <txchannel danteId="54" mediaType="audio">
+            <label>54</label>
+        </txchannel>
+        <txchannel danteId="55" mediaType="audio">
+            <label>55</label>
+        </txchannel>
+        <txchannel danteId="56" mediaType="audio">
+            <label>56</label>
+        </txchannel>
+        <txchannel danteId="57" mediaType="audio">
+            <label>57</label>
+        </txchannel>
+        <txchannel danteId="58" mediaType="audio">
+            <label>58</label>
+        </txchannel>
+        <txchannel danteId="59" mediaType="audio">
+            <label>59</label>
+        </txchannel>
+        <txchannel danteId="60" mediaType="audio">
+            <label>60</label>
+        </txchannel>
+        <txchannel danteId="61" mediaType="audio">
+            <label>61</label>
+        </txchannel>
+        <txchannel danteId="62" mediaType="audio">
+            <label>62</label>
+        </txchannel>
+        <txchannel danteId="63" mediaType="audio">
+            <label>63</label>
+        </txchannel>
+        <txchannel danteId="64" mediaType="audio">
+            <label>64</label>
+        </txchannel>
+        <txchannel danteId="65" mediaType="audio">
+            <label>65</label>
+        </txchannel>
+        <txchannel danteId="66" mediaType="audio">
+            <label>66</label>
+        </txchannel>
+        <txchannel danteId="67" mediaType="audio">
+            <label>67</label>
+        </txchannel>
+        <txchannel danteId="68" mediaType="audio">
+            <label>68</label>
+        </txchannel>
+        <txchannel danteId="69" mediaType="audio">
+            <label>69</label>
+        </txchannel>
+        <txchannel danteId="70" mediaType="audio">
+            <label>70</label>
+        </txchannel>
+        <txchannel danteId="71" mediaType="audio">
+            <label>71</label>
+        </txchannel>
+        <txchannel danteId="72" mediaType="audio">
+            <label>72</label>
+        </txchannel>
+        <txchannel danteId="73" mediaType="audio">
+            <label>73</label>
+        </txchannel>
+        <txchannel danteId="74" mediaType="audio">
+            <label>74</label>
+        </txchannel>
+        <txchannel danteId="75" mediaType="audio">
+            <label>75</label>
+        </txchannel>
+        <txchannel danteId="76" mediaType="audio">
+            <label>76</label>
+        </txchannel>
+        <txchannel danteId="77" mediaType="audio">
+            <label>77</label>
+        </txchannel>
+        <txchannel danteId="78" mediaType="audio">
+            <label>78</label>
+        </txchannel>
+        <txchannel danteId="79" mediaType="audio">
+            <label>79</label>
+        </txchannel>
+        <txchannel danteId="80" mediaType="audio">
+            <label>80</label>
+        </txchannel>
+        <txchannel danteId="81" mediaType="audio">
+            <label>81</label>
+        </txchannel>
+        <txchannel danteId="82" mediaType="audio">
+            <label>82</label>
+        </txchannel>
+        <txchannel danteId="83" mediaType="audio">
+            <label>83</label>
+        </txchannel>
+        <txchannel danteId="84" mediaType="audio">
+            <label>84</label>
+        </txchannel>
+        <txchannel danteId="85" mediaType="audio">
+            <label>85</label>
+        </txchannel>
+        <txchannel danteId="86" mediaType="audio">
+            <label>86</label>
+        </txchannel>
+        <txchannel danteId="87" mediaType="audio">
+            <label>87</label>
+        </txchannel>
+        <txchannel danteId="88" mediaType="audio">
+            <label>88</label>
+        </txchannel>
+        <txchannel danteId="89" mediaType="audio">
+            <label>89</label>
+        </txchannel>
+        <txchannel danteId="90" mediaType="audio">
+            <label>90</label>
+        </txchannel>
+        <txchannel danteId="91" mediaType="audio">
+            <label>91</label>
+        </txchannel>
+        <txchannel danteId="92" mediaType="audio">
+            <label>92</label>
+        </txchannel>
+        <txchannel danteId="93" mediaType="audio">
+            <label>93</label>
+        </txchannel>
+        <txchannel danteId="94" mediaType="audio">
+            <label>94</label>
+        </txchannel>
+        <txchannel danteId="95" mediaType="audio">
+            <label>95</label>
+        </txchannel>
+        <txchannel danteId="96" mediaType="audio">
+            <label>96</label>
+        </txchannel>
+        <txchannel danteId="97" mediaType="audio">
+            <label>97</label>
+        </txchannel>
+        <txchannel danteId="98" mediaType="audio">
+            <label>98</label>
+        </txchannel>
+        <txchannel danteId="99" mediaType="audio">
+            <label>99</label>
+        </txchannel>
+        <txchannel danteId="100" mediaType="audio">
+            <label>100</label>
+        </txchannel>
+        <txchannel danteId="101" mediaType="audio">
+            <label>101</label>
+        </txchannel>
+        <txchannel danteId="102" mediaType="audio">
+            <label>102</label>
+        </txchannel>
+        <txchannel danteId="103" mediaType="audio">
+            <label>103</label>
+        </txchannel>
+        <txchannel danteId="104" mediaType="audio">
+            <label>104</label>
+        </txchannel>
+        <txchannel danteId="105" mediaType="audio">
+            <label>105</label>
+        </txchannel>
+        <txchannel danteId="106" mediaType="audio">
+            <label>106</label>
+        </txchannel>
+        <txchannel danteId="107" mediaType="audio">
+            <label>107</label>
+        </txchannel>
+        <txchannel danteId="108" mediaType="audio">
+            <label>108</label>
+        </txchannel>
+        <txchannel danteId="109" mediaType="audio">
+            <label>109</label>
+        </txchannel>
+        <txchannel danteId="110" mediaType="audio">
+            <label>110</label>
+        </txchannel>
+        <txchannel danteId="111" mediaType="audio">
+            <label>111</label>
+        </txchannel>
+        <txchannel danteId="112" mediaType="audio">
+            <label>112</label>
+        </txchannel>
+        <txchannel danteId="113" mediaType="audio">
+            <label>113</label>
+        </txchannel>
+        <txchannel danteId="114" mediaType="audio">
+            <label>114</label>
+        </txchannel>
+        <txchannel danteId="115" mediaType="audio">
+            <label>115</label>
+        </txchannel>
+        <txchannel danteId="116" mediaType="audio">
+            <label>116</label>
+        </txchannel>
+        <txchannel danteId="117" mediaType="audio">
+            <label>117</label>
+        </txchannel>
+        <txchannel danteId="118" mediaType="audio">
+            <label>118</label>
+        </txchannel>
+        <txchannel danteId="119" mediaType="audio">
+            <label>119</label>
+        </txchannel>
+        <txchannel danteId="120" mediaType="audio">
+            <label>120</label>
+        </txchannel>
+        <txchannel danteId="121" mediaType="audio">
+            <label>121</label>
+        </txchannel>
+        <txchannel danteId="122" mediaType="audio">
+            <label>122</label>
+        </txchannel>
+        <txchannel danteId="123" mediaType="audio">
+            <label>123</label>
+        </txchannel>
+        <txchannel danteId="124" mediaType="audio">
+            <label>124</label>
+        </txchannel>
+        <txchannel danteId="125" mediaType="audio">
+            <label>125</label>
+        </txchannel>
+        <txchannel danteId="126" mediaType="audio">
+            <label>126</label>
+        </txchannel>
+        <txchannel danteId="127" mediaType="audio">
+            <label>127</label>
+        </txchannel>
+        <txchannel danteId="128" mediaType="audio">
+            <label>128</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03</name>
+            <subscribed_channel>03</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04</name>
+            <subscribed_channel>04</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05</name>
+            <subscribed_channel>05</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06</name>
+            <subscribed_channel>06</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07</name>
+            <subscribed_channel>07</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08</name>
+            <subscribed_channel>08</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09</name>
+            <subscribed_channel>09</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10</name>
+            <subscribed_channel>10</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11</name>
+            <subscribed_channel>11</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12</name>
+            <subscribed_channel>12</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+            <subscribed_channel>13</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+            <subscribed_channel>14</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+            <subscribed_channel>15</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+            <subscribed_channel>16</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="17" mediaType="audio">
+            <name>17</name>
+            <subscribed_channel>17</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="18" mediaType="audio">
+            <name>18</name>
+            <subscribed_channel>18</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="19" mediaType="audio">
+            <name>19</name>
+            <subscribed_channel>19</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="20" mediaType="audio">
+            <name>20</name>
+            <subscribed_channel>20</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="21" mediaType="audio">
+            <name>21</name>
+            <subscribed_channel>21</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="22" mediaType="audio">
+            <name>22</name>
+            <subscribed_channel>22</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="23" mediaType="audio">
+            <name>23</name>
+            <subscribed_channel>23</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="24" mediaType="audio">
+            <name>24</name>
+            <subscribed_channel>24</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="25" mediaType="audio">
+            <name>25</name>
+            <subscribed_channel>25</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="26" mediaType="audio">
+            <name>26</name>
+            <subscribed_channel>26</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="27" mediaType="audio">
+            <name>27</name>
+            <subscribed_channel>27</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="28" mediaType="audio">
+            <name>28</name>
+            <subscribed_channel>28</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="29" mediaType="audio">
+            <name>29</name>
+            <subscribed_channel>29</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="30" mediaType="audio">
+            <name>30</name>
+            <subscribed_channel>30</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="31" mediaType="audio">
+            <name>31</name>
+            <subscribed_channel>31</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="32" mediaType="audio">
+            <name>32</name>
+            <subscribed_channel>32</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="33" mediaType="audio">
+            <name>33</name>
+            <subscribed_channel>33</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="34" mediaType="audio">
+            <name>34</name>
+            <subscribed_channel>34</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="35" mediaType="audio">
+            <name>35</name>
+            <subscribed_channel>35</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="36" mediaType="audio">
+            <name>36</name>
+            <subscribed_channel>36</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="37" mediaType="audio">
+            <name>37</name>
+        </rxchannel>
+        <rxchannel danteId="38" mediaType="audio">
+            <name>38</name>
+        </rxchannel>
+        <rxchannel danteId="39" mediaType="audio">
+            <name>39</name>
+        </rxchannel>
+        <rxchannel danteId="40" mediaType="audio">
+            <name>40</name>
+        </rxchannel>
+        <rxchannel danteId="41" mediaType="audio">
+            <name>41</name>
+        </rxchannel>
+        <rxchannel danteId="42" mediaType="audio">
+            <name>42</name>
+        </rxchannel>
+        <rxchannel danteId="43" mediaType="audio">
+            <name>43</name>
+        </rxchannel>
+        <rxchannel danteId="44" mediaType="audio">
+            <name>44</name>
+        </rxchannel>
+        <rxchannel danteId="45" mediaType="audio">
+            <name>45</name>
+        </rxchannel>
+        <rxchannel danteId="46" mediaType="audio">
+            <name>46</name>
+        </rxchannel>
+        <rxchannel danteId="47" mediaType="audio">
+            <name>47</name>
+        </rxchannel>
+        <rxchannel danteId="48" mediaType="audio">
+            <name>48</name>
+        </rxchannel>
+        <rxchannel danteId="49" mediaType="audio">
+            <name>49</name>
+        </rxchannel>
+        <rxchannel danteId="50" mediaType="audio">
+            <name>50</name>
+        </rxchannel>
+        <rxchannel danteId="51" mediaType="audio">
+            <name>51</name>
+        </rxchannel>
+        <rxchannel danteId="52" mediaType="audio">
+            <name>52</name>
+        </rxchannel>
+        <rxchannel danteId="53" mediaType="audio">
+            <name>53</name>
+        </rxchannel>
+        <rxchannel danteId="54" mediaType="audio">
+            <name>54</name>
+        </rxchannel>
+        <rxchannel danteId="55" mediaType="audio">
+            <name>55</name>
+        </rxchannel>
+        <rxchannel danteId="56" mediaType="audio">
+            <name>56</name>
+        </rxchannel>
+        <rxchannel danteId="57" mediaType="audio">
+            <name>57</name>
+        </rxchannel>
+        <rxchannel danteId="58" mediaType="audio">
+            <name>58</name>
+        </rxchannel>
+        <rxchannel danteId="59" mediaType="audio">
+            <name>59</name>
+        </rxchannel>
+        <rxchannel danteId="60" mediaType="audio">
+            <name>60</name>
+        </rxchannel>
+        <rxchannel danteId="61" mediaType="audio">
+            <name>61</name>
+        </rxchannel>
+        <rxchannel danteId="62" mediaType="audio">
+            <name>62</name>
+        </rxchannel>
+        <rxchannel danteId="63" mediaType="audio">
+            <name>63</name>
+        </rxchannel>
+        <rxchannel danteId="64" mediaType="audio">
+            <name>64</name>
+        </rxchannel>
+        <rxchannel danteId="65" mediaType="audio">
+            <name>65</name>
+        </rxchannel>
+        <rxchannel danteId="66" mediaType="audio">
+            <name>66</name>
+        </rxchannel>
+        <rxchannel danteId="67" mediaType="audio">
+            <name>67</name>
+        </rxchannel>
+        <rxchannel danteId="68" mediaType="audio">
+            <name>68</name>
+        </rxchannel>
+        <rxchannel danteId="69" mediaType="audio">
+            <name>69</name>
+        </rxchannel>
+        <rxchannel danteId="70" mediaType="audio">
+            <name>70</name>
+        </rxchannel>
+        <rxchannel danteId="71" mediaType="audio">
+            <name>71</name>
+        </rxchannel>
+        <rxchannel danteId="72" mediaType="audio">
+            <name>72</name>
+        </rxchannel>
+        <rxchannel danteId="73" mediaType="audio">
+            <name>73</name>
+        </rxchannel>
+        <rxchannel danteId="74" mediaType="audio">
+            <name>74</name>
+        </rxchannel>
+        <rxchannel danteId="75" mediaType="audio">
+            <name>75</name>
+        </rxchannel>
+        <rxchannel danteId="76" mediaType="audio">
+            <name>76</name>
+        </rxchannel>
+        <rxchannel danteId="77" mediaType="audio">
+            <name>77</name>
+        </rxchannel>
+        <rxchannel danteId="78" mediaType="audio">
+            <name>78</name>
+        </rxchannel>
+        <rxchannel danteId="79" mediaType="audio">
+            <name>79</name>
+        </rxchannel>
+        <rxchannel danteId="80" mediaType="audio">
+            <name>80</name>
+        </rxchannel>
+        <rxchannel danteId="81" mediaType="audio">
+            <name>81</name>
+        </rxchannel>
+        <rxchannel danteId="82" mediaType="audio">
+            <name>82</name>
+        </rxchannel>
+        <rxchannel danteId="83" mediaType="audio">
+            <name>83</name>
+        </rxchannel>
+        <rxchannel danteId="84" mediaType="audio">
+            <name>84</name>
+        </rxchannel>
+        <rxchannel danteId="85" mediaType="audio">
+            <name>85</name>
+        </rxchannel>
+        <rxchannel danteId="86" mediaType="audio">
+            <name>86</name>
+        </rxchannel>
+        <rxchannel danteId="87" mediaType="audio">
+            <name>87</name>
+        </rxchannel>
+        <rxchannel danteId="88" mediaType="audio">
+            <name>88</name>
+        </rxchannel>
+        <rxchannel danteId="89" mediaType="audio">
+            <name>89</name>
+        </rxchannel>
+        <rxchannel danteId="90" mediaType="audio">
+            <name>90</name>
+        </rxchannel>
+        <rxchannel danteId="91" mediaType="audio">
+            <name>91</name>
+        </rxchannel>
+        <rxchannel danteId="92" mediaType="audio">
+            <name>92</name>
+        </rxchannel>
+        <rxchannel danteId="93" mediaType="audio">
+            <name>93</name>
+        </rxchannel>
+        <rxchannel danteId="94" mediaType="audio">
+            <name>94</name>
+        </rxchannel>
+        <rxchannel danteId="95" mediaType="audio">
+            <name>95</name>
+        </rxchannel>
+        <rxchannel danteId="96" mediaType="audio">
+            <name>96</name>
+        </rxchannel>
+        <rxchannel danteId="97" mediaType="audio">
+            <name>97</name>
+            <subscribed_channel>15</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="98" mediaType="audio">
+            <name>98</name>
+            <subscribed_channel>16</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="99" mediaType="audio">
+            <name>99</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="100" mediaType="audio">
+            <name>100</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="101" mediaType="audio">
+            <name>101</name>
+            <subscribed_channel>03</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="102" mediaType="audio">
+            <name>102</name>
+            <subscribed_channel>04</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="103" mediaType="audio">
+            <name>103</name>
+        </rxchannel>
+        <rxchannel danteId="104" mediaType="audio">
+            <name>104</name>
+        </rxchannel>
+        <rxchannel danteId="105" mediaType="audio">
+            <name>105</name>
+        </rxchannel>
+        <rxchannel danteId="106" mediaType="audio">
+            <name>106</name>
+        </rxchannel>
+        <rxchannel danteId="107" mediaType="audio">
+            <name>107</name>
+        </rxchannel>
+        <rxchannel danteId="108" mediaType="audio">
+            <name>108</name>
+        </rxchannel>
+        <rxchannel danteId="109" mediaType="audio">
+            <name>109</name>
+        </rxchannel>
+        <rxchannel danteId="110" mediaType="audio">
+            <name>110</name>
+        </rxchannel>
+        <rxchannel danteId="111" mediaType="audio">
+            <name>111</name>
+        </rxchannel>
+        <rxchannel danteId="112" mediaType="audio">
+            <name>112</name>
+        </rxchannel>
+        <rxchannel danteId="113" mediaType="audio">
+            <name>113</name>
+        </rxchannel>
+        <rxchannel danteId="114" mediaType="audio">
+            <name>114</name>
+        </rxchannel>
+        <rxchannel danteId="115" mediaType="audio">
+            <name>115</name>
+        </rxchannel>
+        <rxchannel danteId="116" mediaType="audio">
+            <name>116</name>
+        </rxchannel>
+        <rxchannel danteId="117" mediaType="audio">
+            <name>117</name>
+        </rxchannel>
+        <rxchannel danteId="118" mediaType="audio">
+            <name>118</name>
+        </rxchannel>
+        <rxchannel danteId="119" mediaType="audio">
+            <name>119</name>
+        </rxchannel>
+        <rxchannel danteId="120" mediaType="audio">
+            <name>120</name>
+        </rxchannel>
+        <rxchannel danteId="121" mediaType="audio">
+            <name>121</name>
+        </rxchannel>
+        <rxchannel danteId="122" mediaType="audio">
+            <name>122</name>
+        </rxchannel>
+        <rxchannel danteId="123" mediaType="audio">
+            <name>123</name>
+        </rxchannel>
+        <rxchannel danteId="124" mediaType="audio">
+            <name>124</name>
+        </rxchannel>
+        <rxchannel danteId="125" mediaType="audio">
+            <name>125</name>
+        </rxchannel>
+        <rxchannel danteId="126" mediaType="audio">
+            <name>126</name>
+        </rxchannel>
+        <rxchannel danteId="127" mediaType="audio">
+            <name>127</name>
+        </rxchannel>
+        <rxchannel danteId="128" mediaType="audio">
+            <name>128</name>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BB-Spatial-Speakers-01-32</name>
+        <default_name>ML-32D-1cab36</default_name>
+        <instance_id>
+            <device_id>001DC11CAB360000</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>54454143436F7270</manufacturer_id>
+        <manufacturer_name>TEAC Corporation</manufacturer_name>
+        <model_id>0000000001000797</model_id>
+        <model_name>ML-32D</model_name>
+        <model_version>1.0.0</model_version>
+        <device_type>426B6C796E320000</device_type>
+        <device_type_string>Brooklyn II</device_type_string>
+        <friendly_name>BB-Spatial-Speakers-01-32</friendly_name>
+        <redundancy value="true"/>
+        <preferred_master value="true"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.168</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <interface network="1">
+            <ipv4_address mode="dynamic"/>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txchannel danteId="17" mediaType="audio">
+            <label>17</label>
+        </txchannel>
+        <txchannel danteId="18" mediaType="audio">
+            <label>18</label>
+        </txchannel>
+        <txchannel danteId="19" mediaType="audio">
+            <label>19</label>
+        </txchannel>
+        <txchannel danteId="20" mediaType="audio">
+            <label>20</label>
+        </txchannel>
+        <txchannel danteId="21" mediaType="audio">
+            <label>21</label>
+        </txchannel>
+        <txchannel danteId="22" mediaType="audio">
+            <label>22</label>
+        </txchannel>
+        <txchannel danteId="23" mediaType="audio">
+            <label>23</label>
+        </txchannel>
+        <txchannel danteId="24" mediaType="audio">
+            <label>24</label>
+        </txchannel>
+        <txchannel danteId="25" mediaType="audio">
+            <label>25</label>
+        </txchannel>
+        <txchannel danteId="26" mediaType="audio">
+            <label>26</label>
+        </txchannel>
+        <txchannel danteId="27" mediaType="audio">
+            <label>27</label>
+        </txchannel>
+        <txchannel danteId="28" mediaType="audio">
+            <label>28</label>
+        </txchannel>
+        <txchannel danteId="29" mediaType="audio">
+            <label>29</label>
+        </txchannel>
+        <txchannel danteId="30" mediaType="audio">
+            <label>30</label>
+        </txchannel>
+        <txchannel danteId="31" mediaType="audio">
+            <label>31</label>
+        </txchannel>
+        <txchannel danteId="32" mediaType="audio">
+            <label>32</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>speaker 01</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>speaker 02</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>speaker 03</name>
+            <subscribed_channel>03</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>speaker 04</name>
+            <subscribed_channel>04</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>speaker 05</name>
+            <subscribed_channel>05</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>speaker 06</name>
+            <subscribed_channel>06</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>speaker 07</name>
+            <subscribed_channel>07</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>speaker 08</name>
+            <subscribed_channel>08</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>speaker 09</name>
+            <subscribed_channel>09</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>speaker 10</name>
+            <subscribed_channel>10</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>speaker 11</name>
+            <subscribed_channel>11</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>speaker 12</name>
+            <subscribed_channel>12</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>speaker 13</name>
+            <subscribed_channel>13</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>speaker 14</name>
+            <subscribed_channel>14</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>speaker 15</name>
+            <subscribed_channel>15</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>speaker 16</name>
+            <subscribed_channel>16</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="17" mediaType="audio">
+            <name>speaker 17</name>
+            <subscribed_channel>17</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="18" mediaType="audio">
+            <name>speaker 18</name>
+            <subscribed_channel>18</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="19" mediaType="audio">
+            <name>speaker 19</name>
+            <subscribed_channel>19</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="20" mediaType="audio">
+            <name>speaker 20</name>
+            <subscribed_channel>20</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="21" mediaType="audio">
+            <name>speaker 21</name>
+            <subscribed_channel>21</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="22" mediaType="audio">
+            <name>speaker 22</name>
+            <subscribed_channel>22</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="23" mediaType="audio">
+            <name>speaker 23</name>
+            <subscribed_channel>23</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="24" mediaType="audio">
+            <name>speaker 24</name>
+            <subscribed_channel>24</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="25" mediaType="audio">
+            <name>speaker 25</name>
+            <subscribed_channel>25</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="26" mediaType="audio">
+            <name>speaker 26</name>
+            <subscribed_channel>26</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="27" mediaType="audio">
+            <name>speaker 27</name>
+            <subscribed_channel>27</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="28" mediaType="audio">
+            <name>speaker 28</name>
+            <subscribed_channel>28</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="29" mediaType="audio">
+            <name>speaker 29</name>
+            <subscribed_channel>29</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="30" mediaType="audio">
+            <name>speaker 30</name>
+            <subscribed_channel>30</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="31" mediaType="audio">
+            <name>speaker 31</name>
+            <subscribed_channel>31</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="32" mediaType="audio">
+            <name>speaker 32</name>
+            <subscribed_channel>32</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BB-Spatial-Speakers-32-44</name>
+        <default_name>ML-32D-1c2576</default_name>
+        <instance_id>
+            <device_id>001DC11C25760000</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>54454143436F7270</manufacturer_id>
+        <manufacturer_name>TEAC Corporation</manufacturer_name>
+        <model_id>0000000001000797</model_id>
+        <model_name>ML-32D</model_name>
+        <model_version>1.0.0</model_version>
+        <device_type>426B6C796E320000</device_type>
+        <device_type_string>Brooklyn II</device_type_string>
+        <friendly_name>BB-Spatial-Speakers-32-44</friendly_name>
+        <redundancy value="true"/>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.169</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <interface network="1">
+            <ipv4_address mode="dynamic"/>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txchannel danteId="17" mediaType="audio">
+            <label>17</label>
+        </txchannel>
+        <txchannel danteId="18" mediaType="audio">
+            <label>18</label>
+        </txchannel>
+        <txchannel danteId="19" mediaType="audio">
+            <label>19</label>
+        </txchannel>
+        <txchannel danteId="20" mediaType="audio">
+            <label>20</label>
+        </txchannel>
+        <txchannel danteId="21" mediaType="audio">
+            <label>21</label>
+        </txchannel>
+        <txchannel danteId="22" mediaType="audio">
+            <label>22</label>
+        </txchannel>
+        <txchannel danteId="23" mediaType="audio">
+            <label>23</label>
+        </txchannel>
+        <txchannel danteId="24" mediaType="audio">
+            <label>24</label>
+        </txchannel>
+        <txchannel danteId="25" mediaType="audio">
+            <label>25</label>
+        </txchannel>
+        <txchannel danteId="26" mediaType="audio">
+            <label>26</label>
+        </txchannel>
+        <txchannel danteId="27" mediaType="audio">
+            <label>27</label>
+        </txchannel>
+        <txchannel danteId="28" mediaType="audio">
+            <label>28</label>
+        </txchannel>
+        <txchannel danteId="29" mediaType="audio">
+            <label>29</label>
+        </txchannel>
+        <txchannel danteId="30" mediaType="audio">
+            <label>30</label>
+        </txchannel>
+        <txchannel danteId="31" mediaType="audio">
+            <label>31</label>
+        </txchannel>
+        <txchannel danteId="32" mediaType="audio">
+            <label>32</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>speaker33</name>
+            <subscribed_channel>33</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>speaker34</name>
+            <subscribed_channel>34</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>speaker35</name>
+            <subscribed_channel>35</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>speaker36</name>
+            <subscribed_channel>36</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>speaker37</name>
+            <subscribed_channel>37</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>speaker38</name>
+            <subscribed_channel>38</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>speaker39</name>
+            <subscribed_channel>39</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>speaker40</name>
+            <subscribed_channel>40</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>subwoofer1</name>
+            <subscribed_channel>41</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>subwoofer2</name>
+            <subscribed_channel>42</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>subwoofer3</name>
+            <subscribed_channel>43</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>subwoofer4</name>
+            <subscribed_channel>44</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+        </rxchannel>
+        <rxchannel danteId="17" mediaType="audio">
+            <name>17</name>
+        </rxchannel>
+        <rxchannel danteId="18" mediaType="audio">
+            <name>18</name>
+        </rxchannel>
+        <rxchannel danteId="19" mediaType="audio">
+            <name>19</name>
+        </rxchannel>
+        <rxchannel danteId="20" mediaType="audio">
+            <name>20</name>
+        </rxchannel>
+        <rxchannel danteId="21" mediaType="audio">
+            <name>21</name>
+        </rxchannel>
+        <rxchannel danteId="22" mediaType="audio">
+            <name>22</name>
+        </rxchannel>
+        <rxchannel danteId="23" mediaType="audio">
+            <name>23</name>
+        </rxchannel>
+        <rxchannel danteId="24" mediaType="audio">
+            <name>24</name>
+        </rxchannel>
+        <rxchannel danteId="25" mediaType="audio">
+            <name>25</name>
+        </rxchannel>
+        <rxchannel danteId="26" mediaType="audio">
+            <name>26</name>
+        </rxchannel>
+        <rxchannel danteId="27" mediaType="audio">
+            <name>27</name>
+        </rxchannel>
+        <rxchannel danteId="28" mediaType="audio">
+            <name>28</name>
+        </rxchannel>
+        <rxchannel danteId="29" mediaType="audio">
+            <name>29</name>
+        </rxchannel>
+        <rxchannel danteId="30" mediaType="audio">
+            <name>30</name>
+        </rxchannel>
+        <rxchannel danteId="31" mediaType="audio">
+            <name>31</name>
+        </rxchannel>
+        <rxchannel danteId="32" mediaType="audio">
+            <name>32</name>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BBX-ProTools-Computer</name>
+        <default_name>CMAPs-Mac-ProTools</default_name>
+        <instance_id>
+            <device_id>003EE1FFFECC8CEA</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>417564696E617465</manufacturer_id>
+        <manufacturer_name>Audinate Pty Ltd</manufacturer_name>
+        <model_id>4476734D61630000</model_id>
+        <model_name>Dante Virtual Soundcard</model_name>
+        <model_version>4.1.2</model_version>
+        <model_version_string>4.1.2.3</model_version_string>
+        <device_type>4476734D61630000</device_type>
+        <friendly_name>BBX-ProTools-Computer</friendly_name>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <interface network="0"/>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txchannel danteId="17" mediaType="audio">
+            <label>17</label>
+        </txchannel>
+        <txchannel danteId="18" mediaType="audio">
+            <label>18</label>
+        </txchannel>
+        <txchannel danteId="19" mediaType="audio">
+            <label>19</label>
+        </txchannel>
+        <txchannel danteId="20" mediaType="audio">
+            <label>20</label>
+        </txchannel>
+        <txchannel danteId="21" mediaType="audio">
+            <label>21</label>
+        </txchannel>
+        <txchannel danteId="22" mediaType="audio">
+            <label>22</label>
+        </txchannel>
+        <txchannel danteId="23" mediaType="audio">
+            <label>23</label>
+        </txchannel>
+        <txchannel danteId="24" mediaType="audio">
+            <label>24</label>
+        </txchannel>
+        <txchannel danteId="25" mediaType="audio">
+            <label>25</label>
+        </txchannel>
+        <txchannel danteId="26" mediaType="audio">
+            <label>26</label>
+        </txchannel>
+        <txchannel danteId="27" mediaType="audio">
+            <label>27</label>
+        </txchannel>
+        <txchannel danteId="28" mediaType="audio">
+            <label>28</label>
+        </txchannel>
+        <txchannel danteId="29" mediaType="audio">
+            <label>29</label>
+        </txchannel>
+        <txchannel danteId="30" mediaType="audio">
+            <label>30</label>
+        </txchannel>
+        <txchannel danteId="31" mediaType="audio">
+            <label>31</label>
+        </txchannel>
+        <txchannel danteId="32" mediaType="audio">
+            <label>32</label>
+        </txchannel>
+        <txchannel danteId="33" mediaType="audio">
+            <label>33</label>
+        </txchannel>
+        <txchannel danteId="34" mediaType="audio">
+            <label>34</label>
+        </txchannel>
+        <txchannel danteId="35" mediaType="audio">
+            <label>35</label>
+        </txchannel>
+        <txchannel danteId="36" mediaType="audio">
+            <label>36</label>
+        </txchannel>
+        <txchannel danteId="37" mediaType="audio">
+            <label>37</label>
+        </txchannel>
+        <txchannel danteId="38" mediaType="audio">
+            <label>38</label>
+        </txchannel>
+        <txchannel danteId="39" mediaType="audio">
+            <label>39</label>
+        </txchannel>
+        <txchannel danteId="40" mediaType="audio">
+            <label>40</label>
+        </txchannel>
+        <txchannel danteId="41" mediaType="audio">
+            <label>41</label>
+        </txchannel>
+        <txchannel danteId="42" mediaType="audio">
+            <label>42</label>
+        </txchannel>
+        <txchannel danteId="43" mediaType="audio">
+            <label>43</label>
+        </txchannel>
+        <txchannel danteId="44" mediaType="audio">
+            <label>44</label>
+        </txchannel>
+        <txchannel danteId="45" mediaType="audio">
+            <label>45</label>
+        </txchannel>
+        <txchannel danteId="46" mediaType="audio">
+            <label>46</label>
+        </txchannel>
+        <txchannel danteId="47" mediaType="audio">
+            <label>47</label>
+        </txchannel>
+        <txchannel danteId="48" mediaType="audio">
+            <label>48</label>
+        </txchannel>
+        <txchannel danteId="49" mediaType="audio">
+            <label>49</label>
+        </txchannel>
+        <txchannel danteId="50" mediaType="audio">
+            <label>50</label>
+        </txchannel>
+        <txchannel danteId="51" mediaType="audio">
+            <label>51</label>
+        </txchannel>
+        <txchannel danteId="52" mediaType="audio">
+            <label>52</label>
+        </txchannel>
+        <txchannel danteId="53" mediaType="audio">
+            <label>53</label>
+        </txchannel>
+        <txchannel danteId="54" mediaType="audio">
+            <label>54</label>
+        </txchannel>
+        <txchannel danteId="55" mediaType="audio">
+            <label>55</label>
+        </txchannel>
+        <txchannel danteId="56" mediaType="audio">
+            <label>56</label>
+        </txchannel>
+        <txchannel danteId="57" mediaType="audio">
+            <label>57</label>
+        </txchannel>
+        <txchannel danteId="58" mediaType="audio">
+            <label>58</label>
+        </txchannel>
+        <txchannel danteId="59" mediaType="audio">
+            <label>59</label>
+        </txchannel>
+        <txchannel danteId="60" mediaType="audio">
+            <label>60</label>
+        </txchannel>
+        <txchannel danteId="61" mediaType="audio">
+            <label>61</label>
+        </txchannel>
+        <txchannel danteId="62" mediaType="audio">
+            <label>62</label>
+        </txchannel>
+        <txchannel danteId="63" mediaType="audio">
+            <label>63</label>
+        </txchannel>
+        <txchannel danteId="64" mediaType="audio">
+            <label>64</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03</name>
+            <subscribed_channel>03</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04</name>
+            <subscribed_channel>04</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05</name>
+            <subscribed_channel>05</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06</name>
+            <subscribed_channel>06</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07</name>
+            <subscribed_channel>07</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08</name>
+            <subscribed_channel>08</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09</name>
+            <subscribed_channel>09</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10</name>
+            <subscribed_channel>10</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11</name>
+            <subscribed_channel>11</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12</name>
+            <subscribed_channel>12</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+            <subscribed_channel>13</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+            <subscribed_channel>14</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+            <subscribed_channel>15</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+            <subscribed_channel>16</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="17" mediaType="audio">
+            <name>17</name>
+            <subscribed_channel>17</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="18" mediaType="audio">
+            <name>18</name>
+            <subscribed_channel>18</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="19" mediaType="audio">
+            <name>19</name>
+            <subscribed_channel>19</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="20" mediaType="audio">
+            <name>20</name>
+            <subscribed_channel>20</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="21" mediaType="audio">
+            <name>21</name>
+            <subscribed_channel>21</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="22" mediaType="audio">
+            <name>22</name>
+            <subscribed_channel>22</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="23" mediaType="audio">
+            <name>23</name>
+            <subscribed_channel>23</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="24" mediaType="audio">
+            <name>24</name>
+            <subscribed_channel>24</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="25" mediaType="audio">
+            <name>25</name>
+            <subscribed_channel>25</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="26" mediaType="audio">
+            <name>26</name>
+            <subscribed_channel>26</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="27" mediaType="audio">
+            <name>27</name>
+            <subscribed_channel>27</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="28" mediaType="audio">
+            <name>28</name>
+            <subscribed_channel>28</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="29" mediaType="audio">
+            <name>29</name>
+            <subscribed_channel>29</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="30" mediaType="audio">
+            <name>30</name>
+            <subscribed_channel>30</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="31" mediaType="audio">
+            <name>31</name>
+            <subscribed_channel>31</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="32" mediaType="audio">
+            <name>32</name>
+            <subscribed_channel>32</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="33" mediaType="audio">
+            <name>33</name>
+            <subscribed_channel>33</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="34" mediaType="audio">
+            <name>34</name>
+            <subscribed_channel>34</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="35" mediaType="audio">
+            <name>35</name>
+            <subscribed_channel>35</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="36" mediaType="audio">
+            <name>36</name>
+            <subscribed_channel>36</subscribed_channel>
+            <subscribed_device>UCB-GFM6V4W20P</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="37" mediaType="audio">
+            <name>37</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="38" mediaType="audio">
+            <name>38</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="39" mediaType="audio">
+            <name>39</name>
+            <subscribed_channel>03</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="40" mediaType="audio">
+            <name>40</name>
+            <subscribed_channel>04</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="41" mediaType="audio">
+            <name>41</name>
+            <subscribed_channel>05</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="42" mediaType="audio">
+            <name>42</name>
+            <subscribed_channel>06</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="43" mediaType="audio">
+            <name>43</name>
+            <subscribed_channel>15</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="44" mediaType="audio">
+            <name>44</name>
+            <subscribed_channel>16</subscribed_channel>
+            <subscribed_device>MidasMixer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="45" mediaType="audio">
+            <name>45</name>
+            <subscribed_channel>33</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="46" mediaType="audio">
+            <name>46</name>
+            <subscribed_channel>34</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="47" mediaType="audio">
+            <name>47</name>
+            <subscribed_channel>35</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="48" mediaType="audio">
+            <name>48</name>
+            <subscribed_channel>36</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="49" mediaType="audio">
+            <name>49</name>
+            <subscribed_channel>37</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="50" mediaType="audio">
+            <name>50</name>
+            <subscribed_channel>38</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="51" mediaType="audio">
+            <name>51</name>
+        </rxchannel>
+        <rxchannel danteId="52" mediaType="audio">
+            <name>52</name>
+        </rxchannel>
+        <rxchannel danteId="53" mediaType="audio">
+            <name>53</name>
+        </rxchannel>
+        <rxchannel danteId="54" mediaType="audio">
+            <name>54</name>
+        </rxchannel>
+        <rxchannel danteId="55" mediaType="audio">
+            <name>55</name>
+        </rxchannel>
+        <rxchannel danteId="56" mediaType="audio">
+            <name>56</name>
+        </rxchannel>
+        <rxchannel danteId="57" mediaType="audio">
+            <name>57</name>
+        </rxchannel>
+        <rxchannel danteId="58" mediaType="audio">
+            <name>58</name>
+        </rxchannel>
+        <rxchannel danteId="59" mediaType="audio">
+            <name>59</name>
+        </rxchannel>
+        <rxchannel danteId="60" mediaType="audio">
+            <name>60</name>
+        </rxchannel>
+        <rxchannel danteId="61" mediaType="audio">
+            <name>61</name>
+        </rxchannel>
+        <rxchannel danteId="62" mediaType="audio">
+            <name>62</name>
+        </rxchannel>
+        <rxchannel danteId="63" mediaType="audio">
+            <name>63</name>
+        </rxchannel>
+        <rxchannel danteId="64" mediaType="audio">
+            <name>64</name>
+        </rxchannel>
+    </device>
+    <device>
+        <name>BBXs-Mac-Studio</name>
+        <default_name>BBXs-Mac-Studio</default_name>
+        <instance_id>
+            <device_id>A4FC14FFFE0D5540</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>417564696E617465</manufacturer_id>
+        <manufacturer_name>Audinate Pty Ltd</manufacturer_name>
+        <model_id>4476734D61634F73</model_id>
+        <model_name>Dante Virtual Soundcard</model_name>
+        <model_version>4.5.1</model_version>
+        <model_version_string>4.5.1.1</model_version_string>
+        <device_type>4476734D61630000</device_type>
+        <device_type_string>Dante Virtual Soundcard macOS</device_type_string>
+        <friendly_name>BBXs-Mac-Studio</friendly_name>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <interface network="0"/>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txchannel danteId="17" mediaType="audio">
+            <label>17</label>
+        </txchannel>
+        <txchannel danteId="18" mediaType="audio">
+            <label>18</label>
+        </txchannel>
+        <txchannel danteId="19" mediaType="audio">
+            <label>19</label>
+        </txchannel>
+        <txchannel danteId="20" mediaType="audio">
+            <label>20</label>
+        </txchannel>
+        <txchannel danteId="21" mediaType="audio">
+            <label>21</label>
+        </txchannel>
+        <txchannel danteId="22" mediaType="audio">
+            <label>22</label>
+        </txchannel>
+        <txchannel danteId="23" mediaType="audio">
+            <label>23</label>
+        </txchannel>
+        <txchannel danteId="24" mediaType="audio">
+            <label>24</label>
+        </txchannel>
+        <txchannel danteId="25" mediaType="audio">
+            <label>25</label>
+        </txchannel>
+        <txchannel danteId="26" mediaType="audio">
+            <label>26</label>
+        </txchannel>
+        <txchannel danteId="27" mediaType="audio">
+            <label>27</label>
+        </txchannel>
+        <txchannel danteId="28" mediaType="audio">
+            <label>28</label>
+        </txchannel>
+        <txchannel danteId="29" mediaType="audio">
+            <label>29</label>
+        </txchannel>
+        <txchannel danteId="30" mediaType="audio">
+            <label>30</label>
+        </txchannel>
+        <txchannel danteId="31" mediaType="audio">
+            <label>31</label>
+        </txchannel>
+        <txchannel danteId="32" mediaType="audio">
+            <label>32</label>
+        </txchannel>
+        <txchannel danteId="33" mediaType="audio">
+            <label>33</label>
+        </txchannel>
+        <txchannel danteId="34" mediaType="audio">
+            <label>34</label>
+        </txchannel>
+        <txchannel danteId="35" mediaType="audio">
+            <label>35</label>
+        </txchannel>
+        <txchannel danteId="36" mediaType="audio">
+            <label>36</label>
+        </txchannel>
+        <txchannel danteId="37" mediaType="audio">
+            <label>37</label>
+        </txchannel>
+        <txchannel danteId="38" mediaType="audio">
+            <label>38</label>
+        </txchannel>
+        <txchannel danteId="39" mediaType="audio">
+            <label>39</label>
+        </txchannel>
+        <txchannel danteId="40" mediaType="audio">
+            <label>40</label>
+        </txchannel>
+        <txchannel danteId="41" mediaType="audio">
+            <label>41</label>
+        </txchannel>
+        <txchannel danteId="42" mediaType="audio">
+            <label>42</label>
+        </txchannel>
+        <txchannel danteId="43" mediaType="audio">
+            <label>43</label>
+        </txchannel>
+        <txchannel danteId="44" mediaType="audio">
+            <label>44</label>
+        </txchannel>
+        <txchannel danteId="45" mediaType="audio">
+            <label>45</label>
+        </txchannel>
+        <txchannel danteId="46" mediaType="audio">
+            <label>46</label>
+        </txchannel>
+        <txchannel danteId="47" mediaType="audio">
+            <label>47</label>
+        </txchannel>
+        <txchannel danteId="48" mediaType="audio">
+            <label>48</label>
+        </txchannel>
+        <txchannel danteId="49" mediaType="audio">
+            <label>49</label>
+        </txchannel>
+        <txchannel danteId="50" mediaType="audio">
+            <label>50</label>
+        </txchannel>
+        <txchannel danteId="51" mediaType="audio">
+            <label>51</label>
+        </txchannel>
+        <txchannel danteId="52" mediaType="audio">
+            <label>52</label>
+        </txchannel>
+        <txchannel danteId="53" mediaType="audio">
+            <label>53</label>
+        </txchannel>
+        <txchannel danteId="54" mediaType="audio">
+            <label>54</label>
+        </txchannel>
+        <txchannel danteId="55" mediaType="audio">
+            <label>55</label>
+        </txchannel>
+        <txchannel danteId="56" mediaType="audio">
+            <label>56</label>
+        </txchannel>
+        <txchannel danteId="57" mediaType="audio">
+            <label>57</label>
+        </txchannel>
+        <txchannel danteId="58" mediaType="audio">
+            <label>58</label>
+        </txchannel>
+        <txchannel danteId="59" mediaType="audio">
+            <label>59</label>
+        </txchannel>
+        <txchannel danteId="60" mediaType="audio">
+            <label>60</label>
+        </txchannel>
+        <txchannel danteId="61" mediaType="audio">
+            <label>61</label>
+        </txchannel>
+        <txchannel danteId="62" mediaType="audio">
+            <label>62</label>
+        </txchannel>
+        <txchannel danteId="63" mediaType="audio">
+            <label>63</label>
+        </txchannel>
+        <txchannel danteId="64" mediaType="audio">
+            <label>64</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03</name>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04</name>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05</name>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06</name>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07</name>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08</name>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09</name>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10</name>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11</name>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12</name>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+        </rxchannel>
+        <rxchannel danteId="17" mediaType="audio">
+            <name>17</name>
+        </rxchannel>
+        <rxchannel danteId="18" mediaType="audio">
+            <name>18</name>
+        </rxchannel>
+        <rxchannel danteId="19" mediaType="audio">
+            <name>19</name>
+        </rxchannel>
+        <rxchannel danteId="20" mediaType="audio">
+            <name>20</name>
+        </rxchannel>
+        <rxchannel danteId="21" mediaType="audio">
+            <name>21</name>
+        </rxchannel>
+        <rxchannel danteId="22" mediaType="audio">
+            <name>22</name>
+        </rxchannel>
+        <rxchannel danteId="23" mediaType="audio">
+            <name>23</name>
+        </rxchannel>
+        <rxchannel danteId="24" mediaType="audio">
+            <name>24</name>
+        </rxchannel>
+        <rxchannel danteId="25" mediaType="audio">
+            <name>25</name>
+        </rxchannel>
+        <rxchannel danteId="26" mediaType="audio">
+            <name>26</name>
+        </rxchannel>
+        <rxchannel danteId="27" mediaType="audio">
+            <name>27</name>
+        </rxchannel>
+        <rxchannel danteId="28" mediaType="audio">
+            <name>28</name>
+        </rxchannel>
+        <rxchannel danteId="29" mediaType="audio">
+            <name>29</name>
+        </rxchannel>
+        <rxchannel danteId="30" mediaType="audio">
+            <name>30</name>
+        </rxchannel>
+        <rxchannel danteId="31" mediaType="audio">
+            <name>31</name>
+        </rxchannel>
+        <rxchannel danteId="32" mediaType="audio">
+            <name>32</name>
+        </rxchannel>
+        <rxchannel danteId="33" mediaType="audio">
+            <name>33</name>
+        </rxchannel>
+        <rxchannel danteId="34" mediaType="audio">
+            <name>34</name>
+        </rxchannel>
+        <rxchannel danteId="35" mediaType="audio">
+            <name>35</name>
+        </rxchannel>
+        <rxchannel danteId="36" mediaType="audio">
+            <name>36</name>
+        </rxchannel>
+        <rxchannel danteId="37" mediaType="audio">
+            <name>37</name>
+        </rxchannel>
+        <rxchannel danteId="38" mediaType="audio">
+            <name>38</name>
+        </rxchannel>
+        <rxchannel danteId="39" mediaType="audio">
+            <name>39</name>
+        </rxchannel>
+        <rxchannel danteId="40" mediaType="audio">
+            <name>40</name>
+        </rxchannel>
+        <rxchannel danteId="41" mediaType="audio">
+            <name>41</name>
+        </rxchannel>
+        <rxchannel danteId="42" mediaType="audio">
+            <name>42</name>
+        </rxchannel>
+        <rxchannel danteId="43" mediaType="audio">
+            <name>43</name>
+        </rxchannel>
+        <rxchannel danteId="44" mediaType="audio">
+            <name>44</name>
+        </rxchannel>
+        <rxchannel danteId="45" mediaType="audio">
+            <name>45</name>
+        </rxchannel>
+        <rxchannel danteId="46" mediaType="audio">
+            <name>46</name>
+        </rxchannel>
+        <rxchannel danteId="47" mediaType="audio">
+            <name>47</name>
+        </rxchannel>
+        <rxchannel danteId="48" mediaType="audio">
+            <name>48</name>
+        </rxchannel>
+        <rxchannel danteId="49" mediaType="audio">
+            <name>49</name>
+        </rxchannel>
+        <rxchannel danteId="50" mediaType="audio">
+            <name>50</name>
+        </rxchannel>
+        <rxchannel danteId="51" mediaType="audio">
+            <name>51</name>
+        </rxchannel>
+        <rxchannel danteId="52" mediaType="audio">
+            <name>52</name>
+        </rxchannel>
+        <rxchannel danteId="53" mediaType="audio">
+            <name>53</name>
+        </rxchannel>
+        <rxchannel danteId="54" mediaType="audio">
+            <name>54</name>
+        </rxchannel>
+        <rxchannel danteId="55" mediaType="audio">
+            <name>55</name>
+        </rxchannel>
+        <rxchannel danteId="56" mediaType="audio">
+            <name>56</name>
+        </rxchannel>
+        <rxchannel danteId="57" mediaType="audio">
+            <name>57</name>
+        </rxchannel>
+        <rxchannel danteId="58" mediaType="audio">
+            <name>58</name>
+        </rxchannel>
+        <rxchannel danteId="59" mediaType="audio">
+            <name>59</name>
+        </rxchannel>
+        <rxchannel danteId="60" mediaType="audio">
+            <name>60</name>
+        </rxchannel>
+        <rxchannel danteId="61" mediaType="audio">
+            <name>61</name>
+        </rxchannel>
+        <rxchannel danteId="62" mediaType="audio">
+            <name>62</name>
+        </rxchannel>
+        <rxchannel danteId="63" mediaType="audio">
+            <name>63</name>
+        </rxchannel>
+        <rxchannel danteId="64" mediaType="audio">
+            <name>64</name>
+        </rxchannel>
+    </device>
+    <device>
+        <name>Box-1-Meyer-LEFT-RIGHT</name>
+        <default_name>DD-BN22-8240df</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE8240DF</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001630</model_id>
+        <model_name>DD-BN22</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F5800</device_type>
+        <device_type_string>UltimoX2</device_type_string>
+        <friendly_name>Box-1-Meyer-LEFT-RIGHT</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.158</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>Mic 1</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>Mic 2</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>Out 1</name>
+            <subscribed_channel>49</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>Out 2</name>
+            <subscribed_channel>50</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>Box-2-Meyer-CENTER-SUB</name>
+        <default_name>DD-BN22-8240c2</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE8240C2</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001630</model_id>
+        <model_name>DD-BN22</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F5800</device_type>
+        <device_type_string>UltimoX2</device_type_string>
+        <friendly_name>Box-2-Meyer-CENTER-SUB</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.120</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>Mic 1</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>Mic 2</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>Out 1</name>
+            <subscribed_channel>51</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>Out 2</name>
+            <subscribed_channel>52</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>Box-3-Meyer-SRL-SRR</name>
+        <default_name>DD-BN22-8240c0</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE8240C0</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001630</model_id>
+        <model_name>DD-BN22</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F5800</device_type>
+        <device_type_string>UltimoX2</device_type_string>
+        <friendly_name>Box-3-Meyer-SRL-SRR</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.157</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>Mic 1</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>Mic 2</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>Out 1</name>
+            <subscribed_channel>53</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>Out 2 </name>
+            <subscribed_channel>54</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>MidasMixer</name>
+        <default_name>X-DANTE-0f7cfa</default_name>
+        <instance_id>
+            <device_id>001DC10F7CFA0000</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>42656872696E6765</manufacturer_id>
+        <manufacturer_name>Behringer</manufacturer_name>
+        <model_id>582D44414E544500</model_id>
+        <model_name>X-DANTE</model_name>
+        <model_version>4.2.3</model_version>
+        <model_version_string>4.2.3</model_version_string>
+        <device_type>426B6C796E320000</device_type>
+        <device_type_string>Brooklyn II</device_type_string>
+        <friendly_name>MidasMixer</friendly_name>
+        <redundancy value="false"/>
+        <switch_vlan value="1"/>
+        <preferred_master value="false"/>
+        <external_word_clock value="false"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.166</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>0.0.0.0</gateway>
+                <dnsserver>192.168.10.1</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txchannel danteId="17" mediaType="audio">
+            <label>17</label>
+        </txchannel>
+        <txchannel danteId="18" mediaType="audio">
+            <label>18</label>
+        </txchannel>
+        <txchannel danteId="19" mediaType="audio">
+            <label>19</label>
+        </txchannel>
+        <txchannel danteId="20" mediaType="audio">
+            <label>20</label>
+        </txchannel>
+        <txchannel danteId="21" mediaType="audio">
+            <label>21</label>
+        </txchannel>
+        <txchannel danteId="22" mediaType="audio">
+            <label>22</label>
+        </txchannel>
+        <txchannel danteId="23" mediaType="audio">
+            <label>23</label>
+        </txchannel>
+        <txchannel danteId="24" mediaType="audio">
+            <label>24</label>
+        </txchannel>
+        <txchannel danteId="25" mediaType="audio">
+            <label>25</label>
+        </txchannel>
+        <txchannel danteId="26" mediaType="audio">
+            <label>26</label>
+        </txchannel>
+        <txchannel danteId="27" mediaType="audio">
+            <label>27</label>
+        </txchannel>
+        <txchannel danteId="28" mediaType="audio">
+            <label>28</label>
+        </txchannel>
+        <txchannel danteId="29" mediaType="audio">
+            <label>29</label>
+        </txchannel>
+        <txchannel danteId="30" mediaType="audio">
+            <label>30</label>
+        </txchannel>
+        <txchannel danteId="31" mediaType="audio">
+            <label>31</label>
+        </txchannel>
+        <txchannel danteId="32" mediaType="audio">
+            <label>32</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03</name>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04</name>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05</name>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06</name>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07</name>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08</name>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09</name>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10</name>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11</name>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12</name>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+        </rxchannel>
+        <rxchannel danteId="17" mediaType="audio">
+            <name>17</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="18" mediaType="audio">
+            <name>18</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="19" mediaType="audio">
+            <name>19</name>
+            <subscribed_channel>19</subscribed_channel>
+            <subscribed_device>Conors-MacBook-Pro</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="20" mediaType="audio">
+            <name>20</name>
+            <subscribed_channel>20</subscribed_channel>
+            <subscribed_device>Conors-MacBook-Pro</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="21" mediaType="audio">
+            <name>21</name>
+            <subscribed_channel>21</subscribed_channel>
+            <subscribed_device>Conors-MacBook-Pro</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="22" mediaType="audio">
+            <name>22</name>
+            <subscribed_channel>22</subscribed_channel>
+            <subscribed_device>Conors-MacBook-Pro</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="23" mediaType="audio">
+            <name>23</name>
+            <subscribed_channel>23</subscribed_channel>
+            <subscribed_device>Conors-MacBook-Pro</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="24" mediaType="audio">
+            <name>24</name>
+            <subscribed_channel>24</subscribed_channel>
+            <subscribed_device>Conors-MacBook-Pro</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="25" mediaType="audio">
+            <name>25</name>
+        </rxchannel>
+        <rxchannel danteId="26" mediaType="audio">
+            <name>26</name>
+        </rxchannel>
+        <rxchannel danteId="27" mediaType="audio">
+            <name>27</name>
+        </rxchannel>
+        <rxchannel danteId="28" mediaType="audio">
+            <name>28</name>
+        </rxchannel>
+        <rxchannel danteId="29" mediaType="audio">
+            <name>29</name>
+        </rxchannel>
+        <rxchannel danteId="30" mediaType="audio">
+            <name>30</name>
+        </rxchannel>
+        <rxchannel danteId="31" mediaType="audio">
+            <name>31</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>2024s-MacBook-Pro</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="32" mediaType="audio">
+            <name>32</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>2024s-MacBook-Pro</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>RedNetRack</name>
+        <default_name>BKLYN-0211aa</default_name>
+        <instance_id>
+            <device_id>001DC10211AA0000</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>466F637573726974</manufacturer_id>
+        <manufacturer_name>Focusrite Audio Engineering Ltd</manufacturer_name>
+        <model_id>0000000000000001</model_id>
+        <model_name>RedNet 5</model_name>
+        <model_version>1.5.0</model_version>
+        <model_version_string>1.5.0</model_version_string>
+        <device_type>426B6C796E000000</device_type>
+        <device_type_string>Brooklyn</device_type_string>
+        <friendly_name>RedNetRack</friendly_name>
+        <preferred_master value="false"/>
+        <external_word_clock value="false"/>
+        <samplerate>192000</samplerate>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0"/>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03</name>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04</name>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05</name>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06</name>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07</name>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08</name>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09</name>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10</name>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11</name>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12</name>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+        </rxchannel>
+    </device>
+    <device>
+        <name>SL1-AV1-Mics-17-20</name>
+        <default_name>DD-BN40-9321e4</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE9321E4</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001658</model_id>
+        <model_name>DD-BN40</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F3458</device_type>
+        <device_type_string>UltimoX4</device_type_string>
+        <friendly_name>SL1-AV1-Mics-17-20</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.121</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>SL1-Mic 17</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>SL1-Mic 18</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>SL1-Mic 19</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>SL1-Mic 20</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>Output 1</name>
+            <subscribed_channel>01</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>Output 2</name>
+            <subscribed_channel>02</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>SL1-AV1-Mics-21-22-Outs-9-10</name>
+        <default_name>DD-BN22-8240ed</default_name>
+        <instance_id>
+            <device_id>001DC1FFFE8240ED</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>52444C0000000000</manufacturer_id>
+        <manufacturer_name>RDL</manufacturer_name>
+        <model_id>0000000000001630</model_id>
+        <model_name>DD-BN22</model_name>
+        <model_version>1.1.1</model_version>
+        <model_version_string>1.1.1</model_version_string>
+        <device_type>556C74696D6F5800</device_type>
+        <device_type_string>UltimoX2</device_type_string>
+        <friendly_name>SL1-AV1-Mics-21-22-Outs-9-10</friendly_name>
+        <preferred_master value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.122</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>SL1-Mic 21</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>SL1-Mic 22</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>SL1-Out 9</name>
+            <subscribed_channel>09</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>SL1-Out 10</name>
+            <subscribed_channel>10</subscribed_channel>
+            <subscribed_device>Allen-Heath-Audio-Board</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>Tricaster-BBx</name>
+        <default_name>BBxTriCaster</default_name>
+        <instance_id>
+            <device_id>A8A159FFFE18F9BD</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>417564696E617465</manufacturer_id>
+        <manufacturer_name>Audinate Pty Ltd</manufacturer_name>
+        <model_id>44767357696E0000</model_id>
+        <model_name>Dante Virtual Soundcard</model_name>
+        <model_version>4.3.1</model_version>
+        <model_version_string>4.3.1.1</model_version_string>
+        <device_type>44767357696E0000</device_type>
+        <friendly_name>Tricaster-BBx</friendly_name>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <interface network="0"/>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txflow danteId="16" mediaType="audio">
+            <slot channelId="3"/>
+            <slot channelId="4"/>
+        </txflow>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+            <subscribed_channel>61</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+            <subscribed_channel>62</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03</name>
+            <subscribed_channel>63</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04</name>
+            <subscribed_channel>64</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05</name>
+            <subscribed_channel>121</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06</name>
+            <subscribed_channel>122</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07</name>
+            <subscribed_channel>125</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08</name>
+            <subscribed_channel>126</subscribed_channel>
+            <subscribed_device>BB-Spatial-Mac-Mini</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09</name>
+            <subscribed_channel>33</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10</name>
+            <subscribed_channel>34</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11</name>
+            <subscribed_channel>35</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12</name>
+            <subscribed_channel>36</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+            <subscribed_channel>37</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+            <subscribed_channel>38</subscribed_channel>
+            <subscribed_device>Y001-Yamaha-QL5-1aa1ae</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+            <subscribed_channel>15</subscribed_channel>
+            <subscribed_device>Marys-MacBook-Pro</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+            <subscribed_channel>16</subscribed_channel>
+            <subscribed_device>Marys-MacBook-Pro</subscribed_device>
+        </rxchannel>
+    </device>
+    <device>
+        <name>UCB-GFM6V4W20P</name>
+        <default_name>UCB-GFM6V4W20P</default_name>
+        <instance_id>
+            <device_id>A4FC14FFFE49CB11</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>417564696E617465</manufacturer_id>
+        <manufacturer_name>Audinate Pty Ltd</manufacturer_name>
+        <model_id>4476734D61634F73</model_id>
+        <model_name>Dante Virtual Soundcard</model_name>
+        <model_version>4.5.1</model_version>
+        <model_version_string>4.5.1.1</model_version_string>
+        <device_type>4476734D61630000</device_type>
+        <device_type_string>Dante Virtual Soundcard macOS</device_type_string>
+        <friendly_name>UCB-GFM6V4W20P</friendly_name>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <interface network="0"/>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txchannel danteId="17" mediaType="audio">
+            <label>17</label>
+        </txchannel>
+        <txchannel danteId="18" mediaType="audio">
+            <label>18</label>
+        </txchannel>
+        <txchannel danteId="19" mediaType="audio">
+            <label>19</label>
+        </txchannel>
+        <txchannel danteId="20" mediaType="audio">
+            <label>20</label>
+        </txchannel>
+        <txchannel danteId="21" mediaType="audio">
+            <label>21</label>
+        </txchannel>
+        <txchannel danteId="22" mediaType="audio">
+            <label>22</label>
+        </txchannel>
+        <txchannel danteId="23" mediaType="audio">
+            <label>23</label>
+        </txchannel>
+        <txchannel danteId="24" mediaType="audio">
+            <label>24</label>
+        </txchannel>
+        <txchannel danteId="25" mediaType="audio">
+            <label>25</label>
+        </txchannel>
+        <txchannel danteId="26" mediaType="audio">
+            <label>26</label>
+        </txchannel>
+        <txchannel danteId="27" mediaType="audio">
+            <label>27</label>
+        </txchannel>
+        <txchannel danteId="28" mediaType="audio">
+            <label>28</label>
+        </txchannel>
+        <txchannel danteId="29" mediaType="audio">
+            <label>29</label>
+        </txchannel>
+        <txchannel danteId="30" mediaType="audio">
+            <label>30</label>
+        </txchannel>
+        <txchannel danteId="31" mediaType="audio">
+            <label>31</label>
+        </txchannel>
+        <txchannel danteId="32" mediaType="audio">
+            <label>32</label>
+        </txchannel>
+        <txchannel danteId="33" mediaType="audio">
+            <label>33</label>
+        </txchannel>
+        <txchannel danteId="34" mediaType="audio">
+            <label>34</label>
+        </txchannel>
+        <txchannel danteId="35" mediaType="audio">
+            <label>35</label>
+        </txchannel>
+        <txchannel danteId="36" mediaType="audio">
+            <label>36</label>
+        </txchannel>
+        <txchannel danteId="37" mediaType="audio">
+            <label>37</label>
+        </txchannel>
+        <txchannel danteId="38" mediaType="audio">
+            <label>38</label>
+        </txchannel>
+        <txchannel danteId="39" mediaType="audio">
+            <label>39</label>
+        </txchannel>
+        <txchannel danteId="40" mediaType="audio">
+            <label>40</label>
+        </txchannel>
+        <txchannel danteId="41" mediaType="audio">
+            <label>41</label>
+        </txchannel>
+        <txchannel danteId="42" mediaType="audio">
+            <label>42</label>
+        </txchannel>
+        <txchannel danteId="43" mediaType="audio">
+            <label>43</label>
+        </txchannel>
+        <txchannel danteId="44" mediaType="audio">
+            <label>44</label>
+        </txchannel>
+        <txchannel danteId="45" mediaType="audio">
+            <label>45</label>
+        </txchannel>
+        <txchannel danteId="46" mediaType="audio">
+            <label>46</label>
+        </txchannel>
+        <txchannel danteId="47" mediaType="audio">
+            <label>47</label>
+        </txchannel>
+        <txchannel danteId="48" mediaType="audio">
+            <label>48</label>
+        </txchannel>
+        <txchannel danteId="49" mediaType="audio">
+            <label>49</label>
+        </txchannel>
+        <txchannel danteId="50" mediaType="audio">
+            <label>50</label>
+        </txchannel>
+        <txchannel danteId="51" mediaType="audio">
+            <label>51</label>
+        </txchannel>
+        <txchannel danteId="52" mediaType="audio">
+            <label>52</label>
+        </txchannel>
+        <txchannel danteId="53" mediaType="audio">
+            <label>53</label>
+        </txchannel>
+        <txchannel danteId="54" mediaType="audio">
+            <label>54</label>
+        </txchannel>
+        <txchannel danteId="55" mediaType="audio">
+            <label>55</label>
+        </txchannel>
+        <txchannel danteId="56" mediaType="audio">
+            <label>56</label>
+        </txchannel>
+        <txchannel danteId="57" mediaType="audio">
+            <label>57</label>
+        </txchannel>
+        <txchannel danteId="58" mediaType="audio">
+            <label>58</label>
+        </txchannel>
+        <txchannel danteId="59" mediaType="audio">
+            <label>59</label>
+        </txchannel>
+        <txchannel danteId="60" mediaType="audio">
+            <label>60</label>
+        </txchannel>
+        <txchannel danteId="61" mediaType="audio">
+            <label>61</label>
+        </txchannel>
+        <txchannel danteId="62" mediaType="audio">
+            <label>62</label>
+        </txchannel>
+        <txchannel danteId="63" mediaType="audio">
+            <label>63</label>
+        </txchannel>
+        <txchannel danteId="64" mediaType="audio">
+            <label>64</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03</name>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04</name>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05</name>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06</name>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07</name>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08</name>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09</name>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10</name>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11</name>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12</name>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+        </rxchannel>
+        <rxchannel danteId="17" mediaType="audio">
+            <name>17</name>
+        </rxchannel>
+        <rxchannel danteId="18" mediaType="audio">
+            <name>18</name>
+        </rxchannel>
+        <rxchannel danteId="19" mediaType="audio">
+            <name>19</name>
+        </rxchannel>
+        <rxchannel danteId="20" mediaType="audio">
+            <name>20</name>
+        </rxchannel>
+        <rxchannel danteId="21" mediaType="audio">
+            <name>21</name>
+        </rxchannel>
+        <rxchannel danteId="22" mediaType="audio">
+            <name>22</name>
+        </rxchannel>
+        <rxchannel danteId="23" mediaType="audio">
+            <name>23</name>
+        </rxchannel>
+        <rxchannel danteId="24" mediaType="audio">
+            <name>24</name>
+        </rxchannel>
+        <rxchannel danteId="25" mediaType="audio">
+            <name>25</name>
+        </rxchannel>
+        <rxchannel danteId="26" mediaType="audio">
+            <name>26</name>
+        </rxchannel>
+        <rxchannel danteId="27" mediaType="audio">
+            <name>27</name>
+        </rxchannel>
+        <rxchannel danteId="28" mediaType="audio">
+            <name>28</name>
+        </rxchannel>
+        <rxchannel danteId="29" mediaType="audio">
+            <name>29</name>
+        </rxchannel>
+        <rxchannel danteId="30" mediaType="audio">
+            <name>30</name>
+        </rxchannel>
+        <rxchannel danteId="31" mediaType="audio">
+            <name>31</name>
+        </rxchannel>
+        <rxchannel danteId="32" mediaType="audio">
+            <name>32</name>
+        </rxchannel>
+        <rxchannel danteId="33" mediaType="audio">
+            <name>33</name>
+        </rxchannel>
+        <rxchannel danteId="34" mediaType="audio">
+            <name>34</name>
+        </rxchannel>
+        <rxchannel danteId="35" mediaType="audio">
+            <name>35</name>
+        </rxchannel>
+        <rxchannel danteId="36" mediaType="audio">
+            <name>36</name>
+        </rxchannel>
+        <rxchannel danteId="37" mediaType="audio">
+            <name>37</name>
+        </rxchannel>
+        <rxchannel danteId="38" mediaType="audio">
+            <name>38</name>
+        </rxchannel>
+        <rxchannel danteId="39" mediaType="audio">
+            <name>39</name>
+        </rxchannel>
+        <rxchannel danteId="40" mediaType="audio">
+            <name>40</name>
+        </rxchannel>
+        <rxchannel danteId="41" mediaType="audio">
+            <name>41</name>
+        </rxchannel>
+        <rxchannel danteId="42" mediaType="audio">
+            <name>42</name>
+        </rxchannel>
+        <rxchannel danteId="43" mediaType="audio">
+            <name>43</name>
+        </rxchannel>
+        <rxchannel danteId="44" mediaType="audio">
+            <name>44</name>
+        </rxchannel>
+        <rxchannel danteId="45" mediaType="audio">
+            <name>45</name>
+        </rxchannel>
+        <rxchannel danteId="46" mediaType="audio">
+            <name>46</name>
+        </rxchannel>
+        <rxchannel danteId="47" mediaType="audio">
+            <name>47</name>
+        </rxchannel>
+        <rxchannel danteId="48" mediaType="audio">
+            <name>48</name>
+        </rxchannel>
+        <rxchannel danteId="49" mediaType="audio">
+            <name>49</name>
+        </rxchannel>
+        <rxchannel danteId="50" mediaType="audio">
+            <name>50</name>
+        </rxchannel>
+        <rxchannel danteId="51" mediaType="audio">
+            <name>51</name>
+        </rxchannel>
+        <rxchannel danteId="52" mediaType="audio">
+            <name>52</name>
+        </rxchannel>
+        <rxchannel danteId="53" mediaType="audio">
+            <name>53</name>
+        </rxchannel>
+        <rxchannel danteId="54" mediaType="audio">
+            <name>54</name>
+        </rxchannel>
+        <rxchannel danteId="55" mediaType="audio">
+            <name>55</name>
+        </rxchannel>
+        <rxchannel danteId="56" mediaType="audio">
+            <name>56</name>
+        </rxchannel>
+        <rxchannel danteId="57" mediaType="audio">
+            <name>57</name>
+        </rxchannel>
+        <rxchannel danteId="58" mediaType="audio">
+            <name>58</name>
+        </rxchannel>
+        <rxchannel danteId="59" mediaType="audio">
+            <name>59</name>
+        </rxchannel>
+        <rxchannel danteId="60" mediaType="audio">
+            <name>60</name>
+        </rxchannel>
+        <rxchannel danteId="61" mediaType="audio">
+            <name>61</name>
+        </rxchannel>
+        <rxchannel danteId="62" mediaType="audio">
+            <name>62</name>
+        </rxchannel>
+        <rxchannel danteId="63" mediaType="audio">
+            <name>63</name>
+        </rxchannel>
+        <rxchannel danteId="64" mediaType="audio">
+            <name>64</name>
+        </rxchannel>
+    </device>
+    <device>
+        <name>Wireless-Mic-RX</name>
+        <default_name>ULXD4Q-f22ecf</default_name>
+        <instance_id>
+            <device_id>000EDDF22ECF0000</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>5368757265000000</manufacturer_id>
+        <manufacturer_name>Shure Inc.</manufacturer_name>
+        <model_id>0000000000000003</model_id>
+        <model_name>ULXD4Q</model_name>
+        <model_version>0.0.1</model_version>
+        <device_type>426B6C796E320000</device_type>
+        <device_type_string>Brooklyn II</device_type_string>
+        <friendly_name>Wireless-Mic-RX</friendly_name>
+        <switch_vlan value="1"/>
+        <preferred_master value="false"/>
+        <samplerate>48000</samplerate>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.161</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>SL1-WL-Mic 1</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>SL1-WL-Mic 2</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>SL1-WL-Mic 3</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>SL1-WL-Mic 4</label>
+        </txchannel>
+    </device>
+    <device>
+        <name>Y001-Yamaha-QL5-1aa1ae</name>
+        <default_name>BKLYN-II-1aa1ae</default_name>
+        <instance_id>
+            <device_id>001DC11AA1AE0000</device_id>
+            <process_id>0</process_id>
+        </instance_id>
+        <manufacturer_id>59616D6168610000</manufacturer_id>
+        <manufacturer_name>Yamaha Corporation</manufacturer_name>
+        <model_id>384F333200000000</model_id>
+        <model_name>QL5</model_name>
+        <model_version>5.70.0</model_version>
+        <model_version_string>V5.70</model_version_string>
+        <device_type>426B6C796E320000</device_type>
+        <device_type_string>Brooklyn II</device_type_string>
+        <friendly_name>Y001-Yamaha-QL5-1aa1ae</friendly_name>
+        <redundancy value="false"/>
+        <preferred_master value="true"/>
+        <external_word_clock value="false"/>
+        <clock_pullup value="0"/>
+        <samplerate>48000</samplerate>
+        <encoding>24</encoding>
+        <unicast_latency>1000</unicast_latency>
+        <interface network="0">
+            <ipv4_address mode="static">
+                <address>192.168.10.171</address>
+                <netmask>255.255.255.0</netmask>
+                <gateway>192.168.10.1</gateway>
+                <dnsserver>0.0.0.0</dnsserver>
+            </ipv4_address>
+        </interface>
+        <txchannel danteId="1" mediaType="audio">
+            <label>01</label>
+        </txchannel>
+        <txchannel danteId="2" mediaType="audio">
+            <label>02</label>
+        </txchannel>
+        <txchannel danteId="3" mediaType="audio">
+            <label>03</label>
+        </txchannel>
+        <txchannel danteId="4" mediaType="audio">
+            <label>04</label>
+        </txchannel>
+        <txchannel danteId="5" mediaType="audio">
+            <label>05</label>
+        </txchannel>
+        <txchannel danteId="6" mediaType="audio">
+            <label>06</label>
+        </txchannel>
+        <txchannel danteId="7" mediaType="audio">
+            <label>07</label>
+        </txchannel>
+        <txchannel danteId="8" mediaType="audio">
+            <label>08</label>
+        </txchannel>
+        <txchannel danteId="9" mediaType="audio">
+            <label>09</label>
+        </txchannel>
+        <txchannel danteId="10" mediaType="audio">
+            <label>10</label>
+        </txchannel>
+        <txchannel danteId="11" mediaType="audio">
+            <label>11</label>
+        </txchannel>
+        <txchannel danteId="12" mediaType="audio">
+            <label>12</label>
+        </txchannel>
+        <txchannel danteId="13" mediaType="audio">
+            <label>13</label>
+        </txchannel>
+        <txchannel danteId="14" mediaType="audio">
+            <label>14</label>
+        </txchannel>
+        <txchannel danteId="15" mediaType="audio">
+            <label>15</label>
+        </txchannel>
+        <txchannel danteId="16" mediaType="audio">
+            <label>16</label>
+        </txchannel>
+        <txchannel danteId="17" mediaType="audio">
+            <label>17</label>
+        </txchannel>
+        <txchannel danteId="18" mediaType="audio">
+            <label>18</label>
+        </txchannel>
+        <txchannel danteId="19" mediaType="audio">
+            <label>19</label>
+        </txchannel>
+        <txchannel danteId="20" mediaType="audio">
+            <label>20</label>
+        </txchannel>
+        <txchannel danteId="21" mediaType="audio">
+            <label>21</label>
+        </txchannel>
+        <txchannel danteId="22" mediaType="audio">
+            <label>22</label>
+        </txchannel>
+        <txchannel danteId="23" mediaType="audio">
+            <label>23</label>
+        </txchannel>
+        <txchannel danteId="24" mediaType="audio">
+            <label>24</label>
+        </txchannel>
+        <txchannel danteId="25" mediaType="audio">
+            <label>25</label>
+        </txchannel>
+        <txchannel danteId="26" mediaType="audio">
+            <label>26</label>
+        </txchannel>
+        <txchannel danteId="27" mediaType="audio">
+            <label>27</label>
+        </txchannel>
+        <txchannel danteId="28" mediaType="audio">
+            <label>28</label>
+        </txchannel>
+        <txchannel danteId="29" mediaType="audio">
+            <label>29</label>
+        </txchannel>
+        <txchannel danteId="30" mediaType="audio">
+            <label>30</label>
+        </txchannel>
+        <txchannel danteId="31" mediaType="audio">
+            <label>31</label>
+        </txchannel>
+        <txchannel danteId="32" mediaType="audio">
+            <label>32</label>
+        </txchannel>
+        <txchannel danteId="33" mediaType="audio">
+            <label>33</label>
+        </txchannel>
+        <txchannel danteId="34" mediaType="audio">
+            <label>34</label>
+        </txchannel>
+        <txchannel danteId="35" mediaType="audio">
+            <label>35</label>
+        </txchannel>
+        <txchannel danteId="36" mediaType="audio">
+            <label>36</label>
+        </txchannel>
+        <txchannel danteId="37" mediaType="audio">
+            <label>37</label>
+        </txchannel>
+        <txchannel danteId="38" mediaType="audio">
+            <label>38</label>
+        </txchannel>
+        <txchannel danteId="39" mediaType="audio">
+            <label>39</label>
+        </txchannel>
+        <txchannel danteId="40" mediaType="audio">
+            <label>40</label>
+        </txchannel>
+        <txchannel danteId="41" mediaType="audio">
+            <label>41</label>
+        </txchannel>
+        <txchannel danteId="42" mediaType="audio">
+            <label>42</label>
+        </txchannel>
+        <txchannel danteId="43" mediaType="audio">
+            <label>43</label>
+        </txchannel>
+        <txchannel danteId="44" mediaType="audio">
+            <label>44</label>
+        </txchannel>
+        <txchannel danteId="45" mediaType="audio">
+            <label>45</label>
+        </txchannel>
+        <txchannel danteId="46" mediaType="audio">
+            <label>46</label>
+        </txchannel>
+        <txchannel danteId="47" mediaType="audio">
+            <label>47</label>
+        </txchannel>
+        <txchannel danteId="48" mediaType="audio">
+            <label>48</label>
+        </txchannel>
+        <txchannel danteId="49" mediaType="audio">
+            <label>49</label>
+        </txchannel>
+        <txchannel danteId="50" mediaType="audio">
+            <label>50</label>
+        </txchannel>
+        <txchannel danteId="51" mediaType="audio">
+            <label>51</label>
+        </txchannel>
+        <txchannel danteId="52" mediaType="audio">
+            <label>52</label>
+        </txchannel>
+        <txchannel danteId="53" mediaType="audio">
+            <label>53</label>
+        </txchannel>
+        <txchannel danteId="54" mediaType="audio">
+            <label>54</label>
+        </txchannel>
+        <txchannel danteId="55" mediaType="audio">
+            <label>55</label>
+        </txchannel>
+        <txchannel danteId="56" mediaType="audio">
+            <label>56</label>
+        </txchannel>
+        <txchannel danteId="57" mediaType="audio">
+            <label>57</label>
+        </txchannel>
+        <txchannel danteId="58" mediaType="audio">
+            <label>58</label>
+        </txchannel>
+        <txchannel danteId="59" mediaType="audio">
+            <label>59</label>
+        </txchannel>
+        <txchannel danteId="60" mediaType="audio">
+            <label>60</label>
+        </txchannel>
+        <txchannel danteId="61" mediaType="audio">
+            <label>61</label>
+        </txchannel>
+        <txchannel danteId="62" mediaType="audio">
+            <label>62</label>
+        </txchannel>
+        <txchannel danteId="63" mediaType="audio">
+            <label>63</label>
+        </txchannel>
+        <txchannel danteId="64" mediaType="audio">
+            <label>64</label>
+        </txchannel>
+        <rxchannel danteId="1" mediaType="audio">
+            <name>01</name>
+        </rxchannel>
+        <rxchannel danteId="2" mediaType="audio">
+            <name>02</name>
+        </rxchannel>
+        <rxchannel danteId="3" mediaType="audio">
+            <name>03</name>
+        </rxchannel>
+        <rxchannel danteId="4" mediaType="audio">
+            <name>04</name>
+        </rxchannel>
+        <rxchannel danteId="5" mediaType="audio">
+            <name>05</name>
+        </rxchannel>
+        <rxchannel danteId="6" mediaType="audio">
+            <name>06</name>
+        </rxchannel>
+        <rxchannel danteId="7" mediaType="audio">
+            <name>07</name>
+            <subscribed_channel>07</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="8" mediaType="audio">
+            <name>08</name>
+            <subscribed_channel>08</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="9" mediaType="audio">
+            <name>09</name>
+            <subscribed_channel>09</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="10" mediaType="audio">
+            <name>10</name>
+            <subscribed_channel>10</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="11" mediaType="audio">
+            <name>11</name>
+            <subscribed_channel>11</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="12" mediaType="audio">
+            <name>12</name>
+            <subscribed_channel>12</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="13" mediaType="audio">
+            <name>13</name>
+            <subscribed_channel>13</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="14" mediaType="audio">
+            <name>14</name>
+            <subscribed_channel>14</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="15" mediaType="audio">
+            <name>15</name>
+            <subscribed_channel>15</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="16" mediaType="audio">
+            <name>16</name>
+            <subscribed_channel>16</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="17" mediaType="audio">
+            <name>17</name>
+            <subscribed_channel>17</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="18" mediaType="audio">
+            <name>18</name>
+            <subscribed_channel>18</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="19" mediaType="audio">
+            <name>19</name>
+            <subscribed_channel>19</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="20" mediaType="audio">
+            <name>20</name>
+            <subscribed_channel>20</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="21" mediaType="audio">
+            <name>21</name>
+            <subscribed_channel>21</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="22" mediaType="audio">
+            <name>22</name>
+            <subscribed_channel>22</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="23" mediaType="audio">
+            <name>23</name>
+            <subscribed_channel>23</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="24" mediaType="audio">
+            <name>24</name>
+            <subscribed_channel>24</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="25" mediaType="audio">
+            <name>25</name>
+            <subscribed_channel>25</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="26" mediaType="audio">
+            <name>26</name>
+            <subscribed_channel>26</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="27" mediaType="audio">
+            <name>27</name>
+            <subscribed_channel>27</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="28" mediaType="audio">
+            <name>28</name>
+        </rxchannel>
+        <rxchannel danteId="29" mediaType="audio">
+            <name>29</name>
+        </rxchannel>
+        <rxchannel danteId="30" mediaType="audio">
+            <name>30</name>
+        </rxchannel>
+        <rxchannel danteId="31" mediaType="audio">
+            <name>31</name>
+            <subscribed_channel>63</subscribed_channel>
+            <subscribed_device>BBX-ProTools-Computer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="32" mediaType="audio">
+            <name>32</name>
+            <subscribed_channel>64</subscribed_channel>
+            <subscribed_device>BBX-ProTools-Computer</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="33" mediaType="audio">
+            <name>33</name>
+        </rxchannel>
+        <rxchannel danteId="34" mediaType="audio">
+            <name>34</name>
+        </rxchannel>
+        <rxchannel danteId="35" mediaType="audio">
+            <name>35</name>
+            <subscribed_channel>35</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="36" mediaType="audio">
+            <name>36</name>
+            <subscribed_channel>36</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="37" mediaType="audio">
+            <name>37</name>
+            <subscribed_channel>37</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="38" mediaType="audio">
+            <name>38</name>
+            <subscribed_channel>38</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="39" mediaType="audio">
+            <name>39</name>
+            <subscribed_channel>39</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="40" mediaType="audio">
+            <name>40</name>
+            <subscribed_channel>40</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="41" mediaType="audio">
+            <name>41</name>
+            <subscribed_channel>41</subscribed_channel>
+            <subscribed_device>UCB-H601Q2FYPP</subscribed_device>
+        </rxchannel>
+        <rxchannel danteId="42" mediaType="audio">
+            <name>42</name>
+        </rxchannel>
+        <rxchannel danteId="43" mediaType="audio">
+            <name>43</name>
+        </rxchannel>
+        <rxchannel danteId="44" mediaType="audio">
+            <name>44</name>
+        </rxchannel>
+        <rxchannel danteId="45" mediaType="audio">
+            <name>45</name>
+        </rxchannel>
+        <rxchannel danteId="46" mediaType="audio">
+            <name>46</name>
+        </rxchannel>
+        <rxchannel danteId="47" mediaType="audio">
+            <name>47</name>
+        </rxchannel>
+        <rxchannel danteId="48" mediaType="audio">
+            <name>48</name>
+        </rxchannel>
+        <rxchannel danteId="49" mediaType="audio">
+            <name>49</name>
+        </rxchannel>
+        <rxchannel danteId="50" mediaType="audio">
+            <name>50</name>
+        </rxchannel>
+        <rxchannel danteId="51" mediaType="audio">
+            <name>51</name>
+        </rxchannel>
+        <rxchannel danteId="52" mediaType="audio">
+            <name>52</name>
+        </rxchannel>
+        <rxchannel danteId="53" mediaType="audio">
+            <name>53</name>
+        </rxchannel>
+        <rxchannel danteId="54" mediaType="audio">
+            <name>54</name>
+        </rxchannel>
+        <rxchannel danteId="55" mediaType="audio">
+            <name>55</name>
+        </rxchannel>
+        <rxchannel danteId="56" mediaType="audio">
+            <name>56</name>
+        </rxchannel>
+        <rxchannel danteId="57" mediaType="audio">
+            <name>57</name>
+        </rxchannel>
+        <rxchannel danteId="58" mediaType="audio">
+            <name>58</name>
+        </rxchannel>
+        <rxchannel danteId="59" mediaType="audio">
+            <name>59</name>
+        </rxchannel>
+        <rxchannel danteId="60" mediaType="audio">
+            <name>60</name>
+        </rxchannel>
+        <rxchannel danteId="61" mediaType="audio">
+            <name>61</name>
+        </rxchannel>
+        <rxchannel danteId="62" mediaType="audio">
+            <name>62</name>
+        </rxchannel>
+        <rxchannel danteId="63" mediaType="audio">
+            <name>63</name>
+        </rxchannel>
+        <rxchannel danteId="64" mediaType="audio">
+            <name>64</name>
+        </rxchannel>
+    </device>
+</preset>
